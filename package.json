@@ -1,0 +1,18 @@
+{
+  "name": "codex-cli-sub-router",
+  "version": "0.1.0",
+  "description": "Quota-aware multi-subscription launcher for Codex CLI",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "codex-router": "src/cli.js",
+    "csr": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --test"
+  }
+}
